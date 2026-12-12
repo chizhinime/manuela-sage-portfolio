@@ -1,4 +1,4 @@
-# Manuela Sage Portfolio
+# Chizhi Portfolio
 
 A responsive personal portfolio built with semantic HTML, CSS and vanilla JavaScript. The visual direction is a pastel pixel-kawaii scrapbook inspired by the Webwander reference: retro browser chrome, sticker-like headings, dotted dividers, playful cards and soft pastel surfaces.
 
