@@ -1,10 +1,10 @@
-# Manuela Sage Portfolio — DESIGN.md
+# Chizhi Portfolio — DESIGN.md
 
 ## Creative direction
 A personal portfolio with the charm of a hand-curated retro web directory. The interface uses a pastel pixel-kawaii scrapbook language: cream paper, pink and lavender panels, outlined stickers, dotted separators, retro browser framing and playful decorative symbols. It should feel personal, expressive and memorable without sacrificing readability or professional credibility.
 
 ## Brand
-- Name: Manuela Sage
+- Name: Chizhi
 - Descriptor: Knowledge. Technology. Possibilities.
 - Voice: curious, thoughtful, practical, creative and approachable.
 - Personality: real, smart, curious, creative, chill and bold.
